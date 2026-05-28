@@ -1,95 +1,131 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <meta charset="UTF-8">
+        <title>Bootstrap Lecture Finished</title>
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <title>Lambda School Bootstrap Lecture</title>
-        <link href="style.css" rel="stylesheet" type="text/css">
+        <link href="style.css" type="text/css" rel="stylesheet">
+        <!-- Bootstrap -->
+        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
         <!-- Google Fonts -->
         <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-        <!-- Font Awesome -->
-        <link rel="stylesheet" type="text/css" href="font-awesome/css/all.css">
-        <!-- Put your Bootstrap here -->
-        
     </head>
     <body>
         <header>
-            <nav>
-               <h1>Elizabeth Bennet</h1>
-               <ul>
-                <li>
-                  <a href="#">Home</a>
-                </li>
+            <nav class="navbar navbar-expand-lg navbar-light">
+              <div class="container">
+                <h1 class="navbar-brand">Elizabeth Bennet</h1>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent">
+                  <span class="navbar-toggler-icon"></span>
+                </button>
           
-                <li>
-                  <a href="#">About</a>
-                </li>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                  <ul class="nav navbar-nav mr-auto">
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">Home</a>
+                    </li>
           
-                <li>
-                  <a href="#">Blog</a>
-                </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">About</a>
+                    </li>
           
-                <li class="nav-item">
-                  <a href="#">Portfolio</a>
-                </li>
-               </ul>
-              </nav>
-          </header>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">Blog</a>
+                    </li>
           
-          <main>
-            <section id="main">
-              <div class="name">
-                <h2><strong>Elizabeth Bennet</strong></h2>
-                <h3>Web Developer</h3>
-                <button>Hire Me!</button>
-              </div>
-            </section>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">Portfolio</a>
+                    </li>
+                  </ul>
+                 </div>
+                </div>    
+               </nav>
+             </header>
           
-            <section id="work">
-              <div class="project">
-                <img src="https://cdn.pixabay.com/photo/2015/03/26/09/39/cupcakes-690040_960_720.jpg" alt="cupcakes" />
-                <h3>Project One</h3>
-                <p>“We have heard only twice. He wrote me a few lines on Wednesday to say that he had arrived in safety, and to give me his directions, which I particularly begged him to do. He merely added that he should not write again till he had something of importance to mention.”</p>
-                 <button>See Project</button>
-              </div>
-                    
-              <div class="project">
-                <img src="https://cdn.pixabay.com/photo/2014/05/02/21/47/workstation-336369_960_720.jpg" alt="computer"/>
-                <h3>Project Two</h3>
-                <p>“We have heard only twice. He wrote me a few lines on Wednesday to say that he had arrived in safety, and to give me his directions, which I particularly begged him to do. He merely added that he should not write again till he had something of importance to mention.”</p>
-                <button>See Project</button>
-              </div>
-                    
-              <div class="project">
-                <img src="https://cdn.pixabay.com/photo/2015/04/20/13/18/notebook-731212_960_720.jpg" alt="notebook" />
-                <h3>Project Three</h3>
-                <p>“We have heard only twice. He wrote me a few lines on Wednesday to say that he had arrived in safety, and to give me his directions, which I particularly begged him to do. He merely added that he should not write again till he had something of importance to mention.”</p>
-                <button>See Project</button>
-               </div>
-            </section>
+             <main>
+              <div class="container-fluid">
+                <section id="main">
+                  <div class="name text-center">
+                    <h2><strong>Elizabeth Bennet</strong></h2>
+                    <h3>Web Developer</h3>
+                    <button class="btn btn-info btn-lg">Hire Me!</button>
+                  </div>
+                </section>
                 
-            <section id="form">
-              <h3>Sign up for Mailing List</h3>
-            
-              <form>
-                <input type="name" placeholder="Name">
-                <input type="email" placeholder="E-mail">
-                <button type="submit">Submit</button>
-              </form>
-            </section>
-          </main>
+                <section id="work">
+                  <div class="row">
+                    <div class="col-sm-12 col-md-4 col-lg-4 project">
+                      <img src="https://cdn.pixabay.com/photo/2015/03/26/09/39/cupcakes-690040_960_720.jpg" alt="cupcakes" class="img-thumbnail" />
+                      <h3 class="text-center">Project One</h3>
+                      <p>“We have heard only twice. He wrote me a few lines on Wednesday to say that he had arrived in safety, and to give me his directions, which I particularly begged him to do. He merely added that he should not write again till he had something of importance to mention.”</p>
+                      <button class="btn btn-block btn-info">See Project</button>
+                    </div>
+                    
+                    <div class="col-sm-12 col-md-4 col-lg-4 project">
+                      <img src="https://cdn.pixabay.com/photo/2014/05/02/21/47/workstation-336369_960_720.jpg" alt="computer" class="img-thumbnail" />
+                      <h3 class="text-center">Project Two</h3>
+                      <p>“We have heard only twice. He wrote me a few lines on Wednesday to say that he had arrived in safety, and to give me his directions, which I particularly begged him to do. He merely added that he should not write again till he had something of importance to mention.”</p>
+                      <button class="btn btn-block btn-info">See Project</button>
+                    </div>
+                    
+                    <div class="col-sm-12 col-md-4 col-lg-4 project">
+                      <img src="https://cdn.pixabay.com/photo/2015/04/20/13/18/notebook-731212_960_720.jpg" alt="notebook" class="img-thumbnail" />
+                      <h3 class="text-center">Project Three</h3>
+                      <p>“We have heard only twice. He wrote me a few lines on Wednesday to say that he had arrived in safety, and to give me his directions, which I particularly begged him to do. He merely added that he should not write again till he had something of importance to mention.”</p>
+                      <button class="btn btn-block btn-info">See Project</button>
+                    </div>
+                  </div>
+                </section>
+                
+                <section id="form">
+                  <div class="container">
+                     <h3 class="text-center">Sign up for Mailing List</h3>
+                      
+                     <form>
+                       <div class="form-group">
+                         <div class="row">
+                           <div class="col-sm-12 col-md-5 col-lg-5">
+                             <input type="name" class="form-group form-control form-control-lg" placeholder="Name">
+                           </div>
+                            
+                           <div class="col-sm-12 col-md-5 col-lg-5">
+                              <input type="email" class="form-group form-control form-control-lg" placeholder="E-mail">
+                           </div>
+                            
+                           <div class="col-sm-12 col-md-2 col-lg-2">
+                             <button type="submit" class="form-group btn btn-primary btn-lg">Submit</button>
+                           </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </section>
+               </div>
+             </main>
           
-          <footer>
-            <p>&copy; 2020 Elizabeth Bennet All Rights Reserved</p>
+             <footer>
+              <div class="container">
+                <div class="row">
+                  <div class="col-sm-12 col-md-6 col-lg-6">
+                  <p>&copy; 2020 Elizabeth Bennet All Rights Reserved</p>
+                </div>
               
-            <nav>
-              <ul>
-                <li><a href="#"><i class="fab fa-facebook"></i></a></li>
-                <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
-                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-              </ul>
-            </nav>
-          </footer>
+                <div class="col-sm-12 col-md-6 col-lg-6">
+                  <nav>
+                    <ul>
+                      <li><a href="#"><i class="fab fa-facebook"></i></a></li>
+                      <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+                      <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                      <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                    </ul>
+                   </nav>
+                </div>
+                </div>
+               </div>
+           </footer>
+
+           <!--Bootstrap JS Files -->
+           <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+           <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+           <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
     </body>
 </html>
