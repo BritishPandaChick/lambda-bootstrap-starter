@@ -2,10 +2,8 @@
 Starter code for the April 15 How to Use Bootstrap to Build Your Portfolio lecture.
 
 ## Instructions
-Clone this repo or download the zip file. Open code files in your text editor and code along.
-
-## Contributions
-I will not be accepting any pull requests.
+1. Clone this repo or download the zip file. 
+2. Open code files in your text editor and code along.
 
 ## Acknowledgements
 * Lambda School
